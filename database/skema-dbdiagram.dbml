@@ -1,0 +1,31 @@
+// Skema Entity Relational Diagram - Tugas 3 (Dasar Model & Database Migration)
+// Cara pakai: buka https://dbdiagram.io/d -> paste seluruh isi file ini.
+
+Table produk {
+  id integer [primary key, increment]
+  kategori_produk varchar(150)
+  nama_produk text
+  stok integer
+  harga_produk integer
+  created_at timestamp
+  updated_at timestamp
+}
+
+// ===== Tantangan =====
+
+Table kategori {
+  id integer [primary key, increment]
+  nama_kategori varchar
+  created_at timestamp
+  updated_at timestamp
+}
+
+Table pelanggan {
+  id integer [primary key, increment]
+  nama_lengkap varchar
+  jenis_kelamin varchar [note: 'Laki-laki / Perempuan']
+  nomor_hp varchar(20)
+  email varchar
+  created_at timestamp
+  updated_at timestamp
+}
